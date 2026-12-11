@@ -1649,7 +1649,7 @@ apostle_divine_spell_list = [
     # Sin / destructive manifestations
     "bane (free at will)",
     "command (1/long rest)",
-    "inflict wounds (3/long rest)",
+    "inflict wounds (3/long rest; cast at level 2)",
     "hellish rebuke (free at will)",
     "dissonant whispers (2/long rest)",
     "ray of sickness (free at will)",
@@ -1657,22 +1657,22 @@ apostle_divine_spell_list = [
     # Virtue / protective manifestations
     "bless (free at will)",
     "healing word (3/long rest)",
-    "sanctuary (upcasted at level 3; 1/long rest)",
+    "sanctuary (1/long rest)",
     "heroism (1/long rest)",
-    "protection from evil and good (upcasted at level 3; 1/long rest)",
+    "protection from evil and good (1/long rest)",
 
     # More mysterious divine manifestations
     "detect evil and good (free at will)",
     "detect magic (free at will)",
 
-    # Stronger manifestations"
+    # Stronger manifestations
     "guiding bolt (1/short rest)",
     "lesser restoration (1/long rest)",
     "darkness (1/long rest)",
-    "hold person (1/long rest)",
-    "spiritual weapon (1/long rest)",
+    "hold person (1/long rest; cast at level 3)",
+    "spiritual weapon (1/short rest; cast at level 4)",
     "misty step (3/short rest)",
-    "divine smite (upcasted at level 3; 1/short rest)"
+    "divine smite (cast at level 3; 1/short rest)"
 ]
 random_apostle_weapon = [
     
