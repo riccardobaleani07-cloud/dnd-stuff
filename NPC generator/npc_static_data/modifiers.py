@@ -2803,7 +2803,7 @@ race = { # Common elf contains what a race can modify, being some sort of templa
         "other_info": {
             "resistances": {"apply": "add", "expr": [{"const": "fire"}]},
             "vulnerabilities": {"apply": "add", "expr": [{"const": "cold"}]},
-            "other_physical_features": {"apply": "add", "expr": [{"const": [("darkvision", 60, "ft"), "bioluminescence (can emit bright light in 10ft radius and dim light for additional 10ft)"]}]},
+            "other_physical_features": {"apply": "add", "expr": [{"const": [("darkvision", 60, "ft"), ("bioluminescence", 20, "ft")]}]},
             "overall_cr": {"apply": "add", "expr": [{"const": 0.25}]}
         }
     },
@@ -2971,7 +2971,7 @@ race = { # Common elf contains what a race can modify, being some sort of templa
         "other_info": {
             "other_physical_features": {"apply": "add", "expr": [{"const": [
                 ("darkvision", 60, "ft"),
-                ("electroreception (sense electrical fields)", 30, "ft"),
+                ("electroreception (can sense electric fields)", 30, "ft"),
                 "insectoid physiology (grants an odd appeareance and natural armor, already calculated"
             ]}]},
             "overall_cr": {"apply": "add", "expr": [{"const": 0.25}]}
@@ -4165,7 +4165,7 @@ subtype = {
                 "other_physical_features": {"apply": "add", "expr": [{"const": [
                     ("tremorsense", 15, "ft"),
                     ("magnetosense", 60, "ft"),
-                    ("electroreception (sense electrical fields)", 30, "ft")]}]},
+                    ("electroreception (can sense electric fields)", 30, "ft")]}]},
                     "overall_cr": {"apply": "add", "expr": [{"const": 0.125}]}
             }
         },
@@ -4242,7 +4242,7 @@ subtype = {
                 "other_physical_features": {"apply": "add", "expr": [{"const": [
                     "honey production (can produce 2 silver worth of honey per day; more of it makes you suffer 1 exhaustion level for each silver of honey you produce)",
                     "natural stinger (1d4 piercing + poisoned effect (con saving throw DC 14))",
-                    ("electroreception (sense electrical fields)", 15, "ft")]}]},
+                    ("electroreception (can sense electric fields)", 15, "ft")]}]},
                 "overall_cr": {"apply": "add", "expr": [{"const": 0.325}]}
             }
         },
@@ -4258,7 +4258,7 @@ subtype = {
                 "other_physical_features": {"apply": "add", "expr": [{"const": [
                     "honey production (can produce 2 silver worth of honey per day; more of it makes you suffer 1 exhaustion level for each silver of honey you produce)", 
                     "natural stinger (1d4 piercing + poisoned effect (con saving throw DC 14); after using it you immediately drop to 0 HP on a failed con saving throw DC 14)",
-                    ("electroreception (sense electrical fields)", 15, "ft")
+                    ("electroreception (can sense electric fields)", 15, "ft")
                 ]}]},
             "overall_cr": {"apply": "add", "expr": [{"const": 0.25}]}
             }
@@ -4317,7 +4317,7 @@ subtype = {
                     "aposematic coloration (bright warning colors)",
                     "defensive secretions (creatures that grapple you have disadvantage on ability checks)",
                     "fortune symbol (once per day, you can reroll a failed saving throw for yourself or an ally within 10ft)",
-                    ("electrosense (can sense electric fields)", 30, "ft")]}]},
+                    ("electroreception (can sense electric fields)", 30, "ft")]}]},
                 "overall_cr": {"apply": "add", "expr": [{"const": 0.375}]}
             }
         },
